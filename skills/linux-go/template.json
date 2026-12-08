@@ -1,0 +1,14 @@
+{
+  "name": "linux-go",
+  "version": "1.0.0",
+  "entry": "SKILL.md",
+  "routing": "router-only",
+  "commands": [
+    { "name": "survey", "description": "Find out which Linux the host is and where each piece of data can be read on it", "skill": "workflows/survey/SKILL.md" },
+    { "name": "read", "description": "Write a polling reader (procfs, sysfs, config file, command)", "skill": "workflows/read/SKILL.md" },
+    { "name": "stream", "description": "Write an event reader (netlink, log, journald, inotify, audit, eBPF)", "skill": "workflows/stream/SKILL.md" },
+    { "name": "distro", "description": "Make a reader work on another distribution or release", "skill": "workflows/distro/SKILL.md" },
+    { "name": "ship", "description": "Build statically and run as a least-privilege service", "skill": "workflows/ship/SKILL.md" },
+    { "name": "review", "description": "Gate: fixture tests, caps on memory, privileges, read-only, distributions", "skill": "workflows/review/SKILL.md" }
+  ]
+}
